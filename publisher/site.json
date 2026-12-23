@@ -1,0 +1,34 @@
+{
+  "name": "Field Notes (demo publisher)",
+  "accounts": {},
+  "pages": [
+    {
+      "slug": "tide-pools",
+      "title": "Reading a tide pool",
+      "content": "content/tide-pools.md",
+      "license": "licenses/tide-pools.xml",
+      "authors": { "author-a": 60, "author-b": 40 }
+    },
+    {
+      "slug": "sourdough",
+      "title": "Keeping a sourdough starter",
+      "content": "content/sourdough.md",
+      "license": "licenses/sourdough.xml",
+      "authors": { "author-c": 100 }
+    },
+    {
+      "slug": "river-gauge",
+      "title": "What a river gauge tells you",
+      "content": "content/river-gauge.md",
+      "license": "licenses/river-gauge.xml",
+      "authors": { "author-a": 50, "author-b": 30, "author-c": 20 }
+    },
+    {
+      "slug": "city-bees",
+      "title": "Bees on a city roof",
+      "content": "content/city-bees.md",
+      "license": "licenses/city-bees.xml",
+      "authors": { "author-b": 70, "author-c": 30 }
+    }
+  ]
+}

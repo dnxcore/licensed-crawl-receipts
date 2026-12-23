@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsl xmlns="https://rslstandard.org/rsl">
+  <content url="/pages/river-gauge">
+    <license>
+      <prohibits type="usage">ai-train</prohibits>
+      <payment type="crawl">
+        <amount currency="USD">0.01</amount>
+        <accepts type="application/x402+json"/>
+      </payment>
+    </license>
+    <license>
+      <permits type="usage">search ai-train ai-input ai-index</permits>
+      <payment type="crawl">
+        <amount currency="USD">0.02</amount>
+        <accepts type="application/x402+json"/>
+      </payment>
+    </license>
+  </content>
+</rsl>

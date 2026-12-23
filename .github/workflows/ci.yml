@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the toolchain from rust-toolchain.toml
+        run: rustup show
+      - name: Format and clippy
+        run: |
+          cd contracts
+          cargo fmt --all --check
+          cargo clippy --locked --all-targets -- -D warnings
+      - uses: stellar/stellar-cli@v30.0.1
+      - name: Build the WASM from source
+        run: sh scripts/build-contracts.sh
+      - name: Test the freshly built WASM
+        run: cd contracts && cargo test --locked
+
+  javascript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run web:build
+      - run: npm audit --audit-level=high
+
+  # Reads the live Testnet deployment. Run by hand: it fails after a Testnet reset.
+  testnet:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run verify

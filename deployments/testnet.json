@@ -1,0 +1,133 @@
+{
+  "network": "stellar:testnet",
+  "asset": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+  "registry": "CB3H2AMUJ4KPCU6ZH7ES32U2442NX7GKGDQ225J7D2CPKN2QD3HOCFGE",
+  "registryWasmHash": "580b2f91b201c8212ed860053c7741a6dec1cca2fae15d60019a9f88a7c61ed3",
+  "slotWasmHash": "7ccdf5d065215eb8047159683a7719bf25bb6a55975e67f3da80fe24759ffbf8",
+  "publisher": "GBT3NVJXNGIMLMZR5QGL7YMEVAKBJJ272PGFGIC4FPCVOH3LFS7KVCNQ",
+  "crawler": "GBOAEAJQNPQEAMPFYAA7NHWO5HSSBKCJMVPUJGV4S5W2VX2YSKJDU4SO",
+  "authors": {
+    "author-a": "GBJBX7DC3FZ6DDGRSCRUTISACIHUYR5Q7QDFBJIQHJ36655OYOFXQJ3Q",
+    "author-b": "GDZD6POCEVRNQJHPMPTLCR2CTNTZDJMBDNW2CK43WAHAAWMKDJ447G2X",
+    "author-c": "GDLK3HYNCT4VONR4SR37RY3C2HVQ3OHEV3I6RS6SUQ677U5MVEFHMWWQ"
+  },
+  "deployedAt": "2026-12-23T15:54:04.422Z",
+  "listings": [
+    {
+      "page": "tide-pools",
+      "license": 0,
+      "price": "100000",
+      "uses": 13,
+      "content": "a5e44120cf265942d0d1538a2729f4364e6584bb9dd1a32bb1b40176804269d5",
+      "terms": "cd63f5214383d86eb2c0fe8331832fc7d50da8532765ada9f468bc4226a6c7c1",
+      "listing": "5011469893efe35073c52a36c3e7bb20bd29ce3dd3d0f38d49852f207bdff99d",
+      "tx": "e60d417bd15c47365d5922e942d863fed0a2e4dab64f8e2f811a28dcdf7e7978"
+    },
+    {
+      "page": "tide-pools",
+      "license": 1,
+      "price": "300000",
+      "uses": 15,
+      "content": "a5e44120cf265942d0d1538a2729f4364e6584bb9dd1a32bb1b40176804269d5",
+      "terms": "cd63f5214383d86eb2c0fe8331832fc7d50da8532765ada9f468bc4226a6c7c1",
+      "listing": "c7fd432592571e24524e423ba97ab95af13e8722c9ded1c306c42653ca7a6d3a",
+      "tx": "fc4dd92b54d7d5c9084954fb6d3bd1fb3fe9f5a86136fd0c592f47950ab7f5fe"
+    },
+    {
+      "page": "sourdough",
+      "license": 0,
+      "price": "200000",
+      "uses": 13,
+      "content": "878e4d17bd85902d8272a85b22942d1b0d39269708e4003620749ed3f0b1cd12",
+      "terms": "0836e575a249210ab011006ed8f5920f91d70b10b459e61cb744771482730fe9",
+      "listing": "734d0673cba99b3d33d79b7f9ebdacdd031301a179e2694e346ec6b6bce59784",
+      "tx": "d48880849126942d0b03092c7f0b03afb490eb4a3e0529085b93ae952c7a9d4f"
+    },
+    {
+      "page": "river-gauge",
+      "license": 0,
+      "price": "100000",
+      "uses": 13,
+      "content": "b239f167422eda8030864a38eabf33e7d145a05c97e0f2e4a0bd2307d4d1d375",
+      "terms": "be4b34106436897d2bd1525ea80e64930c202ff093507c2ff2dd5af7899d98f7",
+      "listing": "9404efb1b58c3d3ca61f52decaa0a051a28824de8c6b3ea30debff894701a3ea",
+      "tx": "3aa774cf1a09f955addee08c8d03548cfec34d330cd172fa11096ad55067a2db"
+    },
+    {
+      "page": "river-gauge",
+      "license": 1,
+      "price": "200000",
+      "uses": 15,
+      "content": "b239f167422eda8030864a38eabf33e7d145a05c97e0f2e4a0bd2307d4d1d375",
+      "terms": "be4b34106436897d2bd1525ea80e64930c202ff093507c2ff2dd5af7899d98f7",
+      "listing": "5182f0ab8ec190f01a726ae8c6724d479cb3db111305a8a9e1b18bb14cdc0e09",
+      "tx": "a7ac842accb9d0dd26d5c48800877095b021f4719a60398fdbe3757665fd1c16"
+    },
+    {
+      "page": "city-bees",
+      "license": 0,
+      "price": "100000",
+      "uses": 13,
+      "content": "82446859f1cd1dace15a55716e3693550957c22688a7c8ed24114cd8dc0624a7",
+      "terms": "68028a4f7b71c806a827a4ce3cd11d6cf50477180af06e5eaabf84a1ec67e576",
+      "listing": "6caddb4a4dfdf139c5efff9aac1ed695ef742a46ceccdb67f24fe1e7f332b38f",
+      "tx": "257bbc085be6e39170631276335c099fae99d1e8257fca170ddfbcc1731f7d49"
+    }
+  ],
+  "transactions": [
+    {
+      "step": "upload payment slot code",
+      "hash": "1a0720aa62aeee1d4f8103e4395bbd70b5f9545886e29d09c17ff834d152bd54"
+    },
+    {
+      "step": "upload registry code",
+      "hash": "e4d2cd5cf57d0bab4eca0f7fc21f5385d57b6fd6334409901312d5bb9793979c"
+    },
+    {
+      "step": "deploy registry",
+      "hash": "e35f3a6554a231cbc376f19707491cf0f1c336fedeec091e90ed1e31c742a0a1"
+    },
+    {
+      "step": "keep code and registry alive for 120 days",
+      "hash": "44c5ded072efe3b21f4ffcf276d2b4dd1d66e97320984ea6c63d429baa9d9d85"
+    }
+  ],
+  "sales": [
+    {
+      "page": "tide-pools",
+      "listing": "c7fd432592571e24524e423ba97ab95af13e8722c9ded1c306c42653ca7a6d3a",
+      "paymentAddress": "CBCZ4EXYKYRALC5SGMWTQ65CFIDTRNAHVP36XLJNATTTODIQWKO32ZKN",
+      "price": "300000",
+      "paymentTx": "d626562b0df9d75fd0b3a712b1723e89e972487a7c7e914ebf729d78edc6c218",
+      "receiptTx": "9915c818cd5b0a4d147107ef21b29118d0a5cbcf322e1c5344cbac749dbff905",
+      "issuedBy": "publisher"
+    },
+    {
+      "page": "sourdough",
+      "listing": "734d0673cba99b3d33d79b7f9ebdacdd031301a179e2694e346ec6b6bce59784",
+      "paymentAddress": "CAPJMTY2XXXUOQZAGFLIWNKXNVFDQTK7Q7322LA5WMDK3VNZP2SRJJDL",
+      "price": "200000",
+      "paymentTx": "42ea2f41d20d4e1c627cf20a3901bbc48765adb2dd686479a287696da05bfe69",
+      "receiptTx": "0aec4eabc26894867e42ac86f5c87d93a6971eb8cb30bfae8b284df05419a3dd",
+      "issuedBy": "crawler"
+    },
+    {
+      "page": "river-gauge",
+      "listing": "5182f0ab8ec190f01a726ae8c6724d479cb3db111305a8a9e1b18bb14cdc0e09",
+      "paymentAddress": "CADSYQPCGX3ZISHNHHE7Z2FF2IOV5SLZ762W7LQ5GOX23WIT2REEW5AF",
+      "price": "200000",
+      "paymentTx": "6c2ecc564cf50daa90cd280ee8001ad40ea4e4f5926f1cabbfb5111945c96272",
+      "receiptTx": "ac653f8f970151a4527b5be8ec3a3e1490121e7eef0ac5685a04faf402c4f984",
+      "issuedBy": "publisher"
+    },
+    {
+      "page": "city-bees",
+      "listing": "6caddb4a4dfdf139c5efff9aac1ed695ef742a46ceccdb67f24fe1e7f332b38f",
+      "paymentAddress": "CARBBUDEYD6LF4LFFX3QYGUFGHDUUSPX65ZB42Q6QUTY6NKKJ55SIBKO",
+      "price": "100000",
+      "paymentTx": "bb99a62543097ee2660ca204e4fb2daf0157bacde1579af25acce91e403e22a8",
+      "receiptTx": "846abae2891a30d64ce681559a69e7029e079f8ae6382fee109b07bb77a75480",
+      "issuedBy": "publisher"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Licensed Crawl Receipts</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%231f6f5c'/><path d='M4 8.5l2.5 2.5L12 5.5' stroke='white' stroke-width='2' fill='none'/></svg>">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <h1>Licensed Crawl Receipts</h1>
+    <p>Pay per crawled page over x402 on Stellar, with an on-chain licence receipt for each one. Testnet.</p>
+    <nav>
+      <a href="#auditor" data-tab="auditor">Auditor: check a dataset</a>
+      <a href="#publisher" data-tab="publisher">Publisher: sales and receipts</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="source">
+      <label>Registry contract <input id="registry" spellcheck="false"></label>
+      <label>Publisher (the seller you trust) <input id="publisher" spellcheck="false"></label>
+      <p id="source-note" class="muted"></p>
+    </section>
+
+    <section id="auditor" hidden>
+      <p>Every row is hashed in your browser and looked up in the registry. A row is
+        <strong>LICENSED</strong> for AI training, <strong>CRAWL_ONLY</strong> (paid, but not for training),
+        or has <strong>NO_RECEIPT</strong>. Nothing is uploaded, signed or charged.</p>
+      <div class="controls">
+        <label class="button">Choose a dataset file
+          <input type="file" id="file" accept=".jsonl,.json,application/json"></label>
+        <button type="button" id="example">Load the example dataset</button>
+        <button type="button" id="check" class="primary">Check provenance</button>
+      </div>
+      <textarea id="dataset" rows="8" spellcheck="false" aria-label="Dataset rows"
+        placeholder='One JSON row per line: {"id": "…", "content": "page text", "licensee": "G…", "url": "…", "rsl": "…"}'></textarea>
+      <p id="audit-status" role="status"></p>
+      <div id="summary" class="summary"></div>
+      <div class="scroll"><table id="results" hidden>
+        <thead><tr><th>Row</th><th>Result</th><th>Why</th><th>Content SHA-256</th><th>Receipt</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </section>
+
+    <section id="publisher-view" hidden aria-label="Publisher sales">
+      <div class="controls"><button type="button" id="refresh" class="primary">Read sales from the ledger</button></div>
+      <p id="sales-status" role="status"></p>
+      <div id="totals" class="summary"></div>
+      <div class="scroll"><table id="sales" hidden>
+        <thead><tr><th>Sold (UTC)</th><th>Page</th><th>Licence for</th><th>Price</th><th>Crawler</th><th>Paid to authors</th><th>Payment address</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </section>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

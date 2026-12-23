@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.testnet/
+node_modules/
+*.mp4
+*.srt
+demo/
+contracts/target/
+contracts/registry/test_snapshots/
+web/dist/
+videos/

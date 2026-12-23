@@ -1,0 +1,39 @@
+{
+  "name": "licensed-crawl-receipts",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Pay-per-crawl over x402 on Stellar, with an on-chain licence receipt per page and a dataset provenance check.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "demo": "node cli/demo.mjs",
+    "setup": "node cli/setup.mjs",
+    "publisher": "node cli/publisher.mjs",
+    "crawl": "node cli/crawl.mjs",
+    "check": "node cli/check.mjs",
+    "reconcile": "node cli/reconcile.mjs",
+    "verify": "node cli/verify.mjs",
+    "web": "vite",
+    "web:build": "vite build",
+    "build:contracts": "sh scripts/build-contracts.sh",
+    "test": "node --test tests/*.test.mjs",
+    "test:contracts": "cd contracts && cargo test --locked",
+    "lint:contracts": "cd contracts && cargo fmt --all --check && cargo clippy --locked --all-targets -- -D warnings"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.5.0",
+    "@x402/core": "2.35.0",
+    "@x402/stellar": "2.35.0",
+    "@xmldom/xmldom": "0.9.12",
+    "express": "5.3.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.5"
+  },
+  "overrides": {
+    "axios": "1.23.0"
+  }
+}
