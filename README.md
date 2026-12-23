@@ -1,4 +1,4 @@
-<!-- DEMO_VIDEO -->
+https://github.com/user-attachments/assets/e5f86768-e215-406f-b1b5-4ec1cffd49b9
 
 <img src="docs/logo.png" alt="" width="96">
 
